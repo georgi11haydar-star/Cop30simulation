@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --accent: #1f3a8a;
+    --text-main: #222;
+    --text-muted: #666;
+    --border: #ddd;
+    --bg-page: #f2f2f2;
+}
+
+body {
+    font-family: 'Source Sans 3', sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+}
+
+.top-bar {
+    background: #fff;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.75rem;
+}
+
+.top-content {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 10px;
+    color: var(--text-muted);
+}
+
+.logo-bar {
+    text-align: center;
+    padding: 22px 0;
+    background: #fff;
+    border-bottom: 2px solid #000;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 26px;
+    padding: 10px 0;
+    background: #fff;
+    font-size: 0.85rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.nav span {
+    cursor: pointer;
+}
+
+.nav span:hover {
+    color: var(--accent);
+}
+
+.page {
+    display: flex;
+    justify-content: center;
+    padding: 45px 10px;
+}
+
+.article {
+    background: #fff;
+    max-width: 720px;
+    width: 100%;
+    padding: 42px;
+    border: 1px solid var(--border);
+}
+
+.category {
+    font-size: 0.75rem;
+    color: var(--accent);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.date {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 22px;
+}
+
+.title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.1rem;
+    line-height: 1.25;
+    margin-bottom: 12px;
+}
+
+.lead {
+    font-size: 1.1rem;
+    font-weight: 500;
+    line-height: 1.85;
+    margin-bottom: 24px;
+}
+
+.article p {
+    font-size: 1rem;
+    line-height: 1.75;
+    margin-bottom: 18px;
+}
+
+.article h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin: 32px 0 14px;
+}
+
+.activities-intro {
+    margin-bottom: 10px;
+}
+
+.activities-list {
+    margin: 10px 0 24px 22px;
+}
+
+.activities-list li {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+/* Ordered list – selection steps */
+.selection-steps {
+    margin: 10px 0 24px 22px;
+}
+
+.selection-steps li {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    margin: 24px auto 6px;
+}
+
+img.madame-farah {
+    width: 200px;
+}
+
+img.participants {
+    width: 700px;
+}
+
+.caption {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    padding: 18px 0;
+}
